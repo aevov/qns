@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QNS - Quantum Name Service | Free .q Domains</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+            color: #e0e6ed;
+            line-height: 1.6;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #00d4ff 0%, #7b2ff7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .tagline {
+            font-size: 1.5rem;
+            color: #a0aec0;
+            margin-bottom: 3rem;
+        }
+
+        .register-box {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            margin: 0 auto 3rem;
+            max-width: 600px;
+        }
+
+        .input-group {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        input {
+            flex: 1;
+            padding: 1rem;
+            font-size: 1.2rem;
+            border: 2px solid rgba(0, 212, 255, 0.3);
+            background: rgba(255, 255, 255, 0.05);
+            color: #fff;
+            border-radius: 8px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            border-color: #00d4ff;
+        }
+
+        .domain-suffix {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #00d4ff;
+        }
+
+        button {
+            width: 100%;
+            padding: 1.2rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, #00d4ff 0%, #7b2ff7 100%);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 212, 255, 0.3);
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature h3 {
+            color: #00d4ff;
+            margin-bottom: 0.5rem;
+        }
+
+        .status {
+            margin-top: 1rem;
+            padding: 1rem;
+            border-radius: 8px;
+            display: none;
+        }
+
+        .status.success {
+            background: rgba(16, 185, 129, 0.2);
+            border: 1px solid rgba(16, 185, 129, 0.5);
+            color: #10b981;
+        }
+
+        .status.error {
+            background: rgba(239, 68, 68, 0.2);
+            border: 1px solid rgba(239, 68, 68, 0.5);
+            color: #ef4444;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hero">
+        <div>
+            <h1>QNS</h1>
+            <p class="tagline">Quantum Name Service - Free .q Domains Forever</p>
+
+            <div class="register-box">
+                <form id="register-form">
+                    <div class="input-group">
+                        <input type="text" id="domain-name" placeholder="yourname" pattern="[a-z0-9-]+" required />
+                        <span class="domain-suffix">.q</span>
+                    </div>
+                    <button type="submit" id="register-btn">
+                        Register FREE
+                    </button>
+                </form>
+                <div id="status" class="status"></div>
+            </div>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">✨</div>
+                    <h3>100% FREE</h3>
+                    <p>No registration fees. No renewal costs. Forever.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Instant</h3>
+                    <p>Propagates globally in seconds. No 24-48hr wait.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Quantum-Secured</h3>
+                    <p>ACL 3.0 encryption. Future-proof security.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Decentralized</h3>
+                    <p>No single point of failure. Censorship-resistant.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('register-form');
+        const input = document.getElementById('domain-name');
+        const button = document.getElementById('register-btn');
+        const status = document.getElementById('status');
+
+        const ORBITAL = 'https://archive1.web5-q.com';
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const domainName = input.value.toLowerCase().trim();
+            if (!domainName) return;
+
+            const domain = domainName + '.q';
+
+            // Disable form
+            button.disabled = true;
+            button.textContent = 'Checking...';
+            status.style.display = 'none';
+
+            try {
+                // Check availability
+                const checkRes = await fetch(`${ORBITAL}/wp-json/qns/v1/check/${domain}`);
+                const checkData = await checkRes.json();
+
+                if (!checkData.available) {
+                    showStatus('error', `${domain} is already registered`);
+                    return;
+                }
+
+                button.textContent = 'Registering...';
+
+                // Register
+                const regRes = await fetch(`${ORBITAL}/wp-json/qns/v1/register`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ domain })
+                });
+
+                const regData = await regRes.json();
+
+                if (regData.success) {
+                    showStatus('success', `🎉 ${domain} registered successfully! CIP: ${regData.cip.substring(0, 12)}...`);
+                    input.value = '';
+                } else {
+                    showStatus('error', regData.error || 'Registration failed');
+                }
+
+            } catch (error) {
+                showStatus('error', 'Network error. Please try again.');
+                console.error(error);
+            } finally {
+                button.disabled = false;
+                button.textContent = 'Register FREE';
+            }
+        });
+
+        function showStatus(type, message) {
+            status.className = `status ${type}`;
+            status.textContent = message;
+            status.style.display = 'block';
+        }
+    </script>
+</body>
+
+</html>
