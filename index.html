@@ -204,7 +204,11 @@
         const button = document.getElementById('register-btn');
         const status = document.getElementById('status');
 
-        const ORBITAL = 'https://archive1.web5-q.com';
+        const ORBITAL = 'https://archive11.q3';
+
+        function getDeepPath(action, meshId = 'anonymous.q3') {
+            return `${ORBITAL}/quantum-drive/${meshId}/v3/${action}`;
+        }
 
         form.addEventListener('submit', async (e) => {
             e.preventDefault();
@@ -221,7 +225,7 @@
 
             try {
                 // Check availability
-                const checkRes = await fetch(`${ORBITAL}/wp-json/qns/v1/check/${domain}`);
+                const checkRes = await fetch(getDeepPath(`check/${domain}`));
                 const checkData = await checkRes.json();
 
                 if (!checkData.available) {
@@ -232,7 +236,7 @@
                 button.textContent = 'Registering...';
 
                 // Register
-                const regRes = await fetch(`${ORBITAL}/wp-json/qns/v1/register`, {
+                const regRes = await fetch(getDeepPath('register'), {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ domain })
