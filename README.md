@@ -146,6 +146,16 @@ qns/
 
 ---
 
+## Position Layer
+
+The naming claim in this repository is recorded as prior art under DOI 10.5281/zenodo.18407686, in the table of
+[aevov/ResonancePhysics](https://github.com/aevov/ResonancePhysics), and the position that a naming infrastructure is a representation of cognitive
+states is published as seven papers in [aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution record names
+Ifá cosmology as the root. The same papers are rendered as pages on
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence), and [aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) states the
+conditions. The specification surface is [aevov/qns-specification](https://github.com/aevov/qns-specification); this repository states the service
+and its resolution rules.
+
 ## License
 
 Creative Commons Attribution 4.0 International
