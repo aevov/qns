@@ -156,6 +156,25 @@ Ifá cosmology as the root. The same papers are rendered as pages on
 conditions. The specification surface is [aevov/qns-specification](https://github.com/aevov/qns-specification); this repository states the service
 and its resolution rules.
 
+## Published pages
+
+The naming layer this repository states is rendered as pages at
+[spaces/wpwakanda/qns](https://huggingface.co/spaces/wpwakanda/qns), served from
+https://wpwakanda-qns.static.hf.space: an index of the naming layer with its endpoint status, a records page
+for the QDR signing rule, and a seniority page with the dated anchors. The specification surface is
+[spaces/wpwakanda/quantum-web](https://huggingface.co/spaces/wpwakanda/quantum-web) and the physical layer is
+[spaces/wpwakanda/quantum-internet](https://huggingface.co/spaces/wpwakanda/quantum-internet); the estate
+index is [spaces/wpwakanda/aevov-site](https://huggingface.co/spaces/wpwakanda/aevov-site).
+
+The pages restate the specification documents in
+[aevov/qns-specification](https://github.com/aevov/qns-specification) and
+[aevov/quantum-web-standards](https://github.com/aevov/quantum-web-standards) together with this repository's
+resolution rules, and add no claim. The derivation order the estate records is the position in
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution
+record names Ifá cosmology as the root, then the condition set in
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) that formalises it, then the
+records these pages render.
+
 ## License
 
 Creative Commons Attribution 4.0 International
